@@ -1,4 +1,4 @@
-class Solution {
+class Problem {
     public int maximumSaleItems(int[][] items, int budget) {
         int n = items.length;
         int[] cnt = new int[n + 1];
