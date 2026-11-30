@@ -1,4 +1,4 @@
-class Solution {
+class Problem {
     public boolean[] friendRequests(int n, int[][] restrictions, int[][] requests) {
         int[] parent = new int[n];
         int[] rank = new int[n];
