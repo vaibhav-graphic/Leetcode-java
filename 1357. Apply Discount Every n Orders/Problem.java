@@ -1,4 +1,4 @@
-class Cashier {
+class Problem {
     int n, discount, customers = 0;
     int[] products, prices;
 
