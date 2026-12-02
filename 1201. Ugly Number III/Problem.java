@@ -1,4 +1,4 @@
-class Solution {
+class Problem {
     private long gcd(long x, long y) {
         return y == 0 ? x : gcd(y, x % y);
     }
