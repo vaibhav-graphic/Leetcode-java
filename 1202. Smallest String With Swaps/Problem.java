@@ -1,4 +1,4 @@
-class Solution {
+class Problem {
     public String smallestStringWithSwaps(String s, List<List<Integer>> pairs) {
         int n = s.length();
         int[] parent = new int[n];
