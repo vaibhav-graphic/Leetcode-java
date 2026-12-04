@@ -1,4 +1,4 @@
-class Solution {
+class Problem {
     private List<Integer> topoSort(List<List<Integer>> graph, int[] inDegree) {
         int count = graph.size();
         Queue<Integer> queue = new ArrayDeque<>();
