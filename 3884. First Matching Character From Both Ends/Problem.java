@@ -1,4 +1,4 @@
-class P {
+class Problem {
     public int firstMatchingIndex(String s) {
         int limit = (s.length() + 1) / 2;
         for (int i = 0; i < limit; ++i) {
