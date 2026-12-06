@@ -1,4 +1,4 @@
-class Pro {
+class Problem {
     private boolean areConsecutive(char a, char b) {
         int diff = Math.abs(a - b);
         return diff == 1 || diff == 25;
