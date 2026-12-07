@@ -1,4 +1,4 @@
-class Problem {
+class Problem1 {
     List<Integer> circuit;
     public int[][] validArrangement(int[][] pairs) {
         Map<Integer, List<Integer>> graph=new HashMap();
