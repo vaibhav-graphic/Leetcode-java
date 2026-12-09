@@ -1,4 +1,4 @@
-class Pro {
+class Problem {
     public int minimumAverageDifference(int[] nums) {
         int n = nums.length;
         long rightSum = 0;
