@@ -1,4 +1,4 @@
-class Solution {
+class Problem {
     public boolean matchReplacement(String s, String sub, char[][] mappings) {
         boolean[][] canMap = new boolean[128][128];
         for (int c = 0; c < 128; ++c) {
