@@ -1,4 +1,4 @@
-class P {
+class Problem {
     public boolean canMakeSubsequence(String s, String t) {
         int n = s.length();
         int exact = 0, fixed = 0;
