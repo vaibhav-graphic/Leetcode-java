@@ -1,4 +1,4 @@
-class P {
+class Problem {
     public long maxProduct(int[] nums) {
         long a = 0, b = 0;  
         for (int x : nums) {
