@@ -1,4 +1,4 @@
-class Pr {
+class Problem {
     public String replaceDigits(String s) {
         char[] a = s.toCharArray();
         for (int i = 1; i < a.length; i += 2)
