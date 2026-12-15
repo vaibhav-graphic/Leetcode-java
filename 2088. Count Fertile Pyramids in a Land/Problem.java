@@ -1,4 +1,4 @@
-class Solution {
+class Problem {
 
     public int countPyramids(int[][] grid) {
         int m = grid.length,
