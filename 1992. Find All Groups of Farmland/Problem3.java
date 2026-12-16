@@ -1,4 +1,4 @@
-class Problem2 {
+class Problem3 {
     private int[] find(int[][] land,int row,int col){
         int[] res = new int[4];
 
