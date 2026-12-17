@@ -1,4 +1,4 @@
-class P {
+class Problem {
     public int longestSubarray(int[] nums) {
         int ans = 1, prevKeep = 0, keep = 1, changed = 1;
 
