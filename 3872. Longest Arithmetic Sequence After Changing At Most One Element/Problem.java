@@ -1,4 +1,4 @@
-class Solution {
+class Problem {
     public int longestArithmetic(int[] nums) {
         int n = nums.length, m = n + 1;
         double[] d = new double[m];
