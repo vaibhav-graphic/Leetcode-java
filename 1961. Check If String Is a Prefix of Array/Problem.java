@@ -1,4 +1,4 @@
-class Solution {
+class Problem {
     public boolean isPrefixString(String s, String[] words) {
         int n = s.length(), m = words.length;
         int i = 0, j = 0;
