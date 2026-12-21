@@ -1,4 +1,4 @@
-class Solution {
+class Problem {
 
     private int[] getNge(int[] nums) {
         int n = nums.length;
