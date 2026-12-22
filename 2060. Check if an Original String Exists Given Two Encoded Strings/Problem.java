@@ -1,4 +1,4 @@
-class Solution {
+class Problem {
     private String s1, s2;
     private int m, n;
     private Set<String> memo;
