@@ -1,4 +1,4 @@
-class P {
+class Problem {
     public long appealSum(String s) {
         int[] last = new int[26];
         long cur = 0, ans = 0;
