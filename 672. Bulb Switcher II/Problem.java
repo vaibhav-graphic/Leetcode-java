@@ -1,4 +1,4 @@
-class Pr {
+class Problem {
     public int flipLights(int n, int m) {
         if (m == 0 || n == 0) return 1;
         if (n == 1) return 2;
