@@ -1,4 +1,4 @@
-class Solution {
+class Problem {
     public String trafficSignal(int timer) {
         if (timer == 0)
             return "Green";
