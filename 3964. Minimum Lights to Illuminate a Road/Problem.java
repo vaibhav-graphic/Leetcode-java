@@ -1,4 +1,4 @@
-class Solution {
+class Problem {
     public int minLights(int[] lights) {
         int n = lights.length;
         int reach = -1;
