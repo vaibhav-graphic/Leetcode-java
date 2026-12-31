@@ -1,4 +1,4 @@
-class P {
+class Problem {
     public String kthDistinct(String[] arr, int k) {
         Map<String, Integer> counter = new HashMap<>();
         for (String v : arr) {
