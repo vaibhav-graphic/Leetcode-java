@@ -1,5 +1,5 @@
 
-public class  extends VersionControl {
+public class Problem extends VersionControl {
     public int firstBadVersion(int n) {
         
         int low = 1, high = n;
